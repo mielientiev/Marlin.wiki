@@ -33,6 +33,7 @@ The very initial model for the Fishing Report. We will definitely update it in f
 }
 ```
 
+* To get some ideas of how fishing reports look like, explore this http://spinning.kharkov.ua/phpbb/viewforum.php?f=7
 * Location "Камплица" https://www.gismeteo.ua/weather-kamplytsya-97151/
 * 'Rating' is an overall rating for the entire fishing session
 * Lure example http://primanka.com.ua/bait-breath-curly-grub
